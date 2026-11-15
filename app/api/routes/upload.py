@@ -50,7 +50,7 @@ async def upload_dataset(file: UploadFile):
     
     dataset_id = str(uuid4())
 
-    file_path =settings.UPLOAD_DIR / f"{dataset_id}.{extension}" #eg :  # data/abdb343423.csv
+    file_path =settings.UPLOAD_DIR / f"{dataset_id}{extension}" #eg :  # data/abdb343423.csv
     file_path.write_bytes(content)
 
     return {
