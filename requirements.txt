@@ -1,0 +1,7 @@
+pandas
+numpy
+langchain
+openpyxl
+matplotlib
+seaborn
+langgraph

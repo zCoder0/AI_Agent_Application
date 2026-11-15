@@ -1,0 +1,50 @@
+ai-data-analyst/
+│
+├── app/
+│   ├── main.py
+│   │
+│   ├── api/
+│   │   ├── routes/
+│   │   │   ├── upload.py
+│   │   │   ├── analysis.py
+│   │   │   └── chat.py
+│   │   └── dependencies.py
+│   │
+│   ├── agent/
+│   │   ├── graph.py
+│   │   ├── state.py
+│   │   ├── nodes.py
+│   │   └── prompts.py
+│   │
+│   ├── tools/
+│   │   ├── profiling.py
+│   │   ├── statistics.py
+│   │   ├── missing_values.py
+│   │   ├── outliers.py
+│   │   └── visualization.py
+│   │
+│   ├── services/
+│   │   ├── dataset_service.py
+│   │   └── analysis_service.py
+│   │
+│   ├── core/
+│   │   ├── config.py
+│   │   ├── security.py
+│   │   └── logging.py
+│   │
+│   ├── database/
+│   │   ├── models.py
+│   │   └── session.py
+│   │
+│   └── schemas/
+│       ├── dataset.py
+│       └── analysis.py
+│
+├── tests/
+├── data/
+├── artifacts/
+├── Dockerfile
+├── docker-compose.yml
+├── requirements.txt
+├── .env.example
+└── README.md
