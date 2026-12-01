@@ -12,3 +12,5 @@ python-multipart
 
 langgraph 
 langchain-groq
+colorama
+langgraph-cli[inmem]
