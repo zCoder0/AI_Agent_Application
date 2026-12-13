@@ -15,3 +15,6 @@ afficts/
 
 *.csv
 *.xlsx
+*.db
+*.db-shm
+*.db-wal
