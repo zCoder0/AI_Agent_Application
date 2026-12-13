@@ -15,3 +15,5 @@ afficts/
 
 *.csv
 *.xlsx
+
+*.db*
